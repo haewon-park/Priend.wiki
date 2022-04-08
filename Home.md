@@ -1,4 +1,4 @@
-# Priend(Pet + Friend)
+## Priend(Pet + Friend)
 
 
 ### Brief description
